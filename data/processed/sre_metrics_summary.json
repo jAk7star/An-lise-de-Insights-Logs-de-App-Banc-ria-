@@ -1,0 +1,274 @@
+{
+  "total_events": 1200,
+  "overall_non_success_rate_pct": 46.58,
+  "overall_latency": {
+    "mean_ms": 2309.32,
+    "p50_ms": 844.0,
+    "p95_ms": 6936.2,
+    "p99_ms": 7532.14,
+    "max_ms": 7835.0
+  },
+  "status_distribution": {
+    "FAILED": 288,
+    "SUCCESS": 641,
+    "PENDING": 123,
+    "TIMEOUT": 148
+  },
+  "data_quality": {
+    "raw_rows_read": 1202,
+    "empty_rows_dropped": 2,
+    "valid_records": 1200,
+    "duplicate_ticket_ids": 0,
+    "missing_feedback_count": 36,
+    "missing_feedback_pct": 3.0,
+    "mojibake_repaired_count": 1014,
+    "pii_redactions_applied": 0
+  },
+  "by_service": [
+    {
+      "service_affected": "Pix",
+      "total_events": 414,
+      "success_count": 213,
+      "failed_count": 97,
+      "timeout_count": 61,
+      "pending_count": 43,
+      "non_success_rate_pct": 48.55,
+      "latency": {
+        "mean_ms": 2401.96,
+        "p50_ms": 878.0,
+        "p95_ms": 7002.15,
+        "p99_ms": 7547.02,
+        "max_ms": 7835.0
+      },
+      "top_error_codes": {
+        "ERR_GATEWAY_TIMEOUT": 31,
+        "ERR_TIMEOUT": 30,
+        "WARN_PENDING_COMMIT": 25,
+        "ERR_DB_TIMEOUT": 21,
+        "ERR_API": 20
+      }
+    },
+    {
+      "service_affected": "ConsultaSaldo",
+      "total_events": 225,
+      "success_count": 130,
+      "failed_count": 55,
+      "timeout_count": 22,
+      "pending_count": 18,
+      "non_success_rate_pct": 42.22,
+      "latency": {
+        "mean_ms": 2098.68,
+        "p50_ms": 797.0,
+        "p95_ms": 6697.6,
+        "p99_ms": 7428.28,
+        "max_ms": 7734.0
+      },
+      "top_error_codes": {
+        "ERR_VALIDATION": 15,
+        "ERR_GATEWAY_TIMEOUT": 14,
+        "ERR_AUTH": 13,
+        "WARN_RETRY": 12,
+        "ERR_DB_TIMEOUT": 12
+      }
+    },
+    {
+      "service_affected": "API_Core",
+      "total_events": 203,
+      "success_count": 111,
+      "failed_count": 49,
+      "timeout_count": 24,
+      "pending_count": 19,
+      "non_success_rate_pct": 45.32,
+      "latency": {
+        "mean_ms": 2120.98,
+        "p50_ms": 837.0,
+        "p95_ms": 6491.6,
+        "p99_ms": 7361.66,
+        "max_ms": 7697.0
+      },
+      "top_error_codes": {
+        "ERR_NETWORK": 15,
+        "ERR_VALIDATION": 13,
+        "ERR_GATEWAY_TIMEOUT": 12,
+        "ERR_TIMEOUT": 12,
+        "WARN_RETRY": 11
+      }
+    },
+    {
+      "service_affected": "Chatbot",
+      "total_events": 198,
+      "success_count": 107,
+      "failed_count": 43,
+      "timeout_count": 20,
+      "pending_count": 28,
+      "non_success_rate_pct": 45.96,
+      "latency": {
+        "mean_ms": 2358.83,
+        "p50_ms": 803.5,
+        "p95_ms": 7141.5,
+        "p99_ms": 7548.04,
+        "max_ms": 7688.0
+      },
+      "top_error_codes": {
+        "ERR_NETWORK": 19,
+        "WARN_RETRY": 15,
+        "WARN_PENDING_COMMIT": 13,
+        "ERR_VALIDATION": 13,
+        "ERR_GATEWAY_TIMEOUT": 12
+      }
+    },
+    {
+      "service_affected": "API_Auth",
+      "total_events": 160,
+      "success_count": 80,
+      "failed_count": 44,
+      "timeout_count": 21,
+      "pending_count": 15,
+      "non_success_rate_pct": 50.0,
+      "latency": {
+        "mean_ms": 2543.5,
+        "p50_ms": 1041.5,
+        "p95_ms": 7140.25,
+        "p99_ms": 7421.83,
+        "max_ms": 7532.0
+      },
+      "top_error_codes": {
+        "ERR_GATEWAY_TIMEOUT": 12,
+        "ERR_AUTH": 12,
+        "ERR_DB_TIMEOUT": 12,
+        "ERR_TIMEOUT": 9,
+        "ERR_API": 9
+      }
+    }
+  ],
+  "by_datacenter": [
+    {
+      "datacenter": "DC_MG",
+      "total_events": 418,
+      "non_success_rate_pct": 46.89,
+      "latency": {
+        "mean_ms": 2311.94,
+        "p50_ms": 831.5,
+        "p95_ms": 6987.5,
+        "p99_ms": 7521.26,
+        "max_ms": 7734.0
+      }
+    },
+    {
+      "datacenter": "DC_RJ",
+      "total_events": 411,
+      "non_success_rate_pct": 47.45,
+      "latency": {
+        "mean_ms": 2327.23,
+        "p50_ms": 867.0,
+        "p95_ms": 6847.5,
+        "p99_ms": 7396.6,
+        "max_ms": 7614.0
+      }
+    },
+    {
+      "datacenter": "DC_SP",
+      "total_events": 371,
+      "non_success_rate_pct": 45.28,
+      "latency": {
+        "mean_ms": 2286.52,
+        "p50_ms": 842.0,
+        "p95_ms": 7017.5,
+        "p99_ms": 7664.2,
+        "max_ms": 7835.0
+      }
+    }
+  ],
+  "incident_samples": [
+    {
+      "ticket_id": "TCK-000311",
+      "service_affected": "Pix",
+      "transaction_status": "FAILED",
+      "error_code": "ERR_API",
+      "datacenter": "DC_SP",
+      "api_latency_ms": 7835.0,
+      "customer_feedback": "Pix demorou para concluir."
+    },
+    {
+      "ticket_id": "TCK-000329",
+      "service_affected": "Pix",
+      "transaction_status": "FAILED",
+      "error_code": "ERR_API",
+      "datacenter": "DC_SP",
+      "api_latency_ms": 7660.0,
+      "customer_feedback": "Valor não saiu da tela de processamento."
+    },
+    {
+      "ticket_id": "TCK-000301",
+      "service_affected": "ConsultaSaldo",
+      "transaction_status": "TIMEOUT",
+      "error_code": "ERR_TIMEOUT",
+      "datacenter": "DC_MG",
+      "api_latency_ms": 7734.0,
+      "customer_feedback": "Aplicativo travou ao consultar saldo."
+    },
+    {
+      "ticket_id": "TCK-000191",
+      "service_affected": "ConsultaSaldo",
+      "transaction_status": "FAILED",
+      "error_code": "ERR_VALIDATION",
+      "datacenter": "DC_SP",
+      "api_latency_ms": 7675.0,
+      "customer_feedback": "Saldo não carregou."
+    },
+    {
+      "ticket_id": "TCK-000883",
+      "service_affected": "API_Core",
+      "transaction_status": "PENDING",
+      "error_code": "WARN_PENDING_COMMIT",
+      "datacenter": "DC_MG",
+      "api_latency_ms": 7697.0,
+      "customer_feedback": "Erro inesperado durante operação."
+    },
+    {
+      "ticket_id": "TCK-000318",
+      "service_affected": "API_Core",
+      "transaction_status": "FAILED",
+      "error_code": "ERR_DB_TIMEOUT",
+      "datacenter": "DC_SP",
+      "api_latency_ms": 7674.0,
+      "customer_feedback": "Serviço indisponível."
+    },
+    {
+      "ticket_id": "TCK-000628",
+      "service_affected": "Chatbot",
+      "transaction_status": "TIMEOUT",
+      "error_code": "ERR_GATEWAY_TIMEOUT",
+      "datacenter": "DC_SP",
+      "api_latency_ms": 7688.0,
+      "customer_feedback": "Atendimento automático repetiu respostas."
+    },
+    {
+      "ticket_id": "TCK-000819",
+      "service_affected": "Chatbot",
+      "transaction_status": "FAILED",
+      "error_code": "ERR_API",
+      "datacenter": "DC_RJ",
+      "api_latency_ms": 7614.0,
+      "customer_feedback": "Resposta sem relação com minha dúvida."
+    },
+    {
+      "ticket_id": "TCK-000196",
+      "service_affected": "API_Auth",
+      "transaction_status": "FAILED",
+      "error_code": "ERR_NETWORK",
+      "datacenter": "DC_MG",
+      "api_latency_ms": 7532.0,
+      "customer_feedback": "Sessão expirou inesperadamente."
+    },
+    {
+      "ticket_id": "TCK-001063",
+      "service_affected": "API_Auth",
+      "transaction_status": "FAILED",
+      "error_code": "ERR_API",
+      "datacenter": "DC_MG",
+      "api_latency_ms": 7459.0,
+      "customer_feedback": "Não consegui fazer login."
+    }
+  ]
+}

@@ -60,7 +60,7 @@ Em vez de enviar uma planilha bruta para um LLM (o que causa alucinações numé
 | **Chatbot** | 198 | 46.0% | 2359 | 804 | 7142 | 7548 | 7688 | `ERR_NETWORK` (19), `WARN_RETRY` (15), `WARN_PENDING_COMMIT` (13) |
 | **API_Auth** | 160 | 50.0% | 2544 | 1042 | 7140 | 7422 | 7532 | `ERR_GATEWAY_TIMEOUT` (12), `ERR_AUTH` (12), `ERR_DB_TIMEOUT` (12) |
 
-> **Honestidade Epistêmica (ACID / Teorema CAP & FinOps):** Como os logs de aplicação não contêm telemetria de engine de banco de dados (locks, CPU, memória, lag de replicação), o relatório explicita essa limitação em vez de inferir violações ACID/CAP sem evidência. Além disso, o pipeline reduz o payload ao enviar apenas métricas agregadas e amostras estratificadas ao Gemini, mas **não publica benchmark percentual de economia de tokens** (`%`).
+> **Honestidade Epistêmica (ACID / Teorema CAP & FinOps):** Como os logs de aplicação não contêm telemetria de engine de banco de dados (locks, CPU, memória, lag de replicação), o relatório explicita essa limitação em vez de inferir violações ACID/CAP sem evidência. Em FinOps de contexto (`python -m src.token_report`), o resumo enviado ao LLM (`sre_metrics_summary.json`: `7.075 bytes` / `~1.766 tokens` estimados via `ceil(chars/4)`) é **98,02% menor em bytes** (`~98,01%` em tokens estimados) do que o arquivo limpo completo (`banking_logs_clean.json`: `358.161 bytes` / `~88.938 tokens`). A contagem em tokens é heurística, não faturada pelo tokenizer do Gemini.
 
 Veja o relatório completo gerado pelo pipeline em [`docs/executive_summary.md`](docs/executive_summary.md).
 

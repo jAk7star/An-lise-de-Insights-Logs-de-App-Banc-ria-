@@ -6,7 +6,7 @@
 ![LGPD](https://img.shields.io/badge/Privacy-Zero--Exposure%20PII%20Redaction-purple.svg)
 ![CI](https://github.com/jAk7star/An-lise-de-Insights-Logs-de-App-Banc-ria-/actions/workflows/ci.yml/badge.svg)
 
-Pipeline reproduzível de **Engenharia de Dados, Qualidade de Dados (LGPD/Zero-Exposure), Observabilidade SRE e Diagnóstico Assistido por IA (Google Gemini API)** aplicado a **1.200+ logs reais simulados** de um aplicativo bancário digital (`Pix`, `API_Auth`, `API_Core`, `ConsultaSaldo` e `Chatbot`).
+Pipeline reproduzível de **Engenharia de Dados, Qualidade de Dados (LGPD/Zero-Exposure), Observabilidade SRE e Diagnóstico Assistido por IA (Google Gemini API)** aplicado a **1.200 eventos simulados** de um aplicativo bancário (`Pix`, `API_Auth`, `API_Core`, `ConsultaSaldo` e `Chatbot`).
 
 ---
 
@@ -60,7 +60,7 @@ Em vez de enviar uma planilha bruta para um LLM (o que causa alucinações numé
 | **Chatbot** | 198 | 46.0% | 2359 | 804 | 7142 | 7548 | 7688 | `ERR_NETWORK` (19), `WARN_RETRY` (15), `WARN_PENDING_COMMIT` (13) |
 | **API_Auth** | 160 | 50.0% | 2544 | 1042 | 7140 | 7422 | 7532 | `ERR_GATEWAY_TIMEOUT` (12), `ERR_AUTH` (12), `ERR_DB_TIMEOUT` (12) |
 
-> **Honestidade Epistêmica (ACID / Teorema CAP):** Como os logs de aplicação não contêm telemetria de engine de banco de dados (locks, CPU, memória, lag de replicação), o relatório explicita essa limitação em vez de inferir violações ACID/CAP sem evidência.
+> **Honestidade Epistêmica (ACID / Teorema CAP & FinOps):** Como os logs de aplicação não contêm telemetria de engine de banco de dados (locks, CPU, memória, lag de replicação), o relatório explicita essa limitação em vez de inferir violações ACID/CAP sem evidência. Além disso, o pipeline reduz o payload ao enviar apenas métricas agregadas e amostras estratificadas ao Gemini, mas **não publica benchmark percentual de economia de tokens** (`%`).
 
 Veja o relatório completo gerado pelo pipeline em [`docs/executive_summary.md`](docs/executive_summary.md).
 
